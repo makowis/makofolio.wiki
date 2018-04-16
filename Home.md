@@ -1,1 +1,1 @@
-Welcome to the makowis-portfolio wiki!
+* [[開発環境/IDEAの設定]]
